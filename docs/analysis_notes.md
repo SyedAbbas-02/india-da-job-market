@@ -90,3 +90,10 @@ Analysis set: 246 postings (Naukri 76, LinkedIn 65, Indeed 53, Foundit 52). Data
 - SQL + Power BI 51 rows (50.0%), SQL + Python 42 (41.2%), SQL + Tableau 36 (35.3%), SQL + Excel 42 (41.2%). Share of postings asking for the second skill that also state SQL: Power BI 89.5% (51 of 57), Python 95.5% (42 of 44), Tableau 90.0% (36 of 40), Excel 85.7% (42 of 49). SQL postings that also state Python: 53.8%. 27 postings state both Power BI and Python.
 - Pairs with Dashboards/visualization (for example Power BI 96.5%, Tableau 97.5%) are not used: the concept may overlap with tool aliases in the vocabulary (check pending).
 - Limits: pooled across portals (Q1 found SQL stated on 53% of Naukri Data Analyst rows against 82 to 88% elsewhere), pairs under 10 rows not shown, counts only, no significance claims, salary by skill pair not answerable (Q3: 39 clean salaries).
+
+## Phase 5 dashboard checks (2026-12-02)
+
+- Page 1 values checked against SQL: top 10 skills n = 102, experience by portal 46 / 37 / 19, entry-level share by city n = 244 (2 rows with Other or Unknown city excluded).
+- Page 2 salary card: Power BI first showed 38 clean salaries with a midpoint, SQL has 37 because job 147 (5 to 17 LPA range) is excluded. The Power BI measures now exclude job_id 147. Overall median 4.0 LPA (n = 37) confirmed in Pandas; Bengaluru 4.5 LPA (n = 11) matches sql/12.
+- The salary card covers all titles, not only Data Analyst rows. It shows "Not enough data" under 5 postings and adds "Small sample" under 10.
+- The skills chart subtitle shows live n and adds a caution under 20 postings. Fresher band in the Data Analyst base is 19 postings.
