@@ -97,3 +97,4 @@ Analysis set: 246 postings (Naukri 76, LinkedIn 65, Indeed 53, Foundit 52). Data
 - Page 2 salary card: Power BI first showed 38 clean salaries with a midpoint, SQL has 37 because job 147 (5 to 17 LPA range) is excluded. The Power BI measures now exclude job_id 147. Overall median 4.0 LPA (n = 37) confirmed in Pandas; Bengaluru 4.5 LPA (n = 11) matches sql/12.
 - The salary card covers all titles, not only Data Analyst rows. It shows "Not enough data" under 5 postings and adds "Small sample" under 10.
 - The skills chart subtitle shows live n and adds a caution under 20 postings. Fresher band in the Data Analyst base is 19 postings.
+Dashboard salary figures use 37 rows: 39 clean salaries, of which 38 have a midpoint, and job 147 is excluded (5 to 17 LPA range), as in the SQL medians.
